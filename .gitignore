@@ -1,0 +1,24 @@
+# Obsidian 配置（包含敏感信息）
+data.json
+.obsidian/
+
+# 备份文件
+*.backup
+*.bak
+*.backup.*
+
+# 测试文件
+test-connection-*.html
+
+# Node modules
+node_modules/
+
+# 构建产物
+main.js.map
+dist/
+
+# 日志
+*.log
+
+# macOS
+.DS_Store
