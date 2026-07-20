@@ -1,10 +1,12 @@
 {
   "id": "memos-ai-sync-plus",
-  "name": "Memos AI Sync+",
-  "version": "1.0.5",
+  "name": "Memos AI Sync+ (Custom)",
+  "version": "1.0.5-custom",
   "minAppVersion": "1.4.0",
-  "description": "Sync Memos (v0.21 and earlier) notes with optional AI enhancement.",
-  "author": "erbanku",
-  "authorUrl": "https://github.com/erbanku",
-  "isDesktopOnly": false
+  "description": "定制版：修复 UI 显示问题，支持 NVIDIA 自定义模型。原插件：erbanku/obsidian-memos-ai-sync-plus",
+  "author": "erbanku (原版) + Nova (定制)",
+  "authorUrl": "https://github.com/hfly2019/obsidian-memos-ai-sync-plus",
+  "isDesktopOnly": false,
+  "fundingUrl": "https://github.com/sponsors/erbanku",
+  "updateKey": "hfly2019/obsidian-memos-ai-sync-plus"
 }
